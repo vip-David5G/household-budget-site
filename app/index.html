@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth — Household Budget</title>
+<meta name="description" content="Hearth keeps a household's money in one calm place: monthly budgets, every transaction, savings goals and a plain-words report.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#/dashboard"><span class="flame">&#9670;</span> Hearth<small>Household Budget</small></a>
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#/dashboard">Dashboard</a>
+      <a href="#/transactions">Transactions</a>
+      <a href="#/budgets">Budgets</a>
+      <a href="#/goals">Goals</a>
+      <a href="#/reports">Reports</a>
+    </nav>
+    <div class="month-picker">
+      <label for="month-select">Month</label>
+      <select id="month-select" aria-label="Choose month"></select>
+    </div>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site">
+  <p>Hearth is a household budget keeper for one family of four. All figures are the sample household's own records, stored only in this browser — nothing is sent anywhere. Made with plain files: no trackers, no accounts, no network.</p>
+</footer>
+<script src="data.js"></script>
+<script src="store.js"></script>
+<script src="charts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
